@@ -21,7 +21,7 @@ jobs:
         run: npm install
 
       - name: Build Windows EXE (Portable + Setup)
-        run: npm run build:exe
+        run: npx electron-builder --win --publish never
 
       - name: Upload Windows EXE Artifacts
         uses: actions/upload-artifact@v4
